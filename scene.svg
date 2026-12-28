@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="wall" x2="1" y2=".6"><stop stop-color="#fff5df"/><stop offset=".55" stop-color="#f8dfb7"/><stop offset="1" stop-color="#d89a64"/></linearGradient>
+ <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#fff8df"/><stop offset=".55" stop-color="#ffedc7"/><stop offset="1" stop-color="#eab783"/></linearGradient>
+ <linearGradient id="wash"><stop stop-color="#fff4e0" stop-opacity=".96"/><stop offset=".5" stop-color="#fff2db" stop-opacity=".7"/><stop offset="1" stop-color="#ffeacb" stop-opacity="0"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+ <g id="leaf"><path d="M0 0l10-17 3 12 13-9-5 15 13-1-12 11 4 6-16-3-7 12-1-14-14-4 6-5-7-10 14 6z" fill="#b85d30"/></g>
+</defs>
+<path fill="url(#wall)" d="M0 0h1600v900H0z"/>
+<g opacity=".63" stroke="#ad7148" stroke-width="16" fill="url(#glass)">
+ <path d="M-65 660V155Q110-60 285 155v505z"/>
+ <path d="M311 660V155Q486-60 661 155v505z"/>
+ <path d="M687 660V155Q862-60 1037 155v505z"/>
+</g>
+<g stroke="#bf8758" stroke-width="10" opacity=".55" fill="none">
+ <path d="M110 75v585M-55 270h330M-55 450h330M485 75v585M320 270h330M320 450h330M861 75v585M696 270h330M696 450h330"/>
+ <path d="M0 680h1100M0 705h1100M0 780h1100"/>
+</g>
+<g fill="#fff5cd" opacity=".55" filter="url(#blur)"><ellipse cx="300" cy="340" rx="270" ry="240"/><ellipse cx="790" cy="500" rx="250" ry="170"/></g>
+<g fill="none" stroke="#885033" stroke-linecap="round" opacity=".75">
+ <path d="M-40 20Q130 85 310 50T620 -20" stroke-width="17"/>
+ <path d="M130 67Q178 136 275 148M260 61Q360 100 435 90M400 48Q455 18 510 0" stroke-width="6"/>
+</g>
+<g opacity=".8"><use href="#leaf" transform="translate(90 70) rotate(35)"/><use href="#leaf" transform="translate(155 100) rotate(120) scale(.8)"/><use href="#leaf" transform="translate(230 137) rotate(65)"/><use href="#leaf" transform="translate(320 57) rotate(20)"/><use href="#leaf" transform="translate(405 88) rotate(100) scale(.8)"/><use href="#leaf" transform="translate(475 20) rotate(45)"/></g>
+<path fill="url(#wash)" d="M0 0h1000v900H0z"/>
+</svg>

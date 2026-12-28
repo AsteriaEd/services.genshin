@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110">
+<defs>
+ <linearGradient id="warm" x2=".8" y2="1"><stop stop-color="#f4c76d"/><stop offset=".48" stop-color="#db8737"/><stop offset="1" stop-color="#ac4e31"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#eaa455"/><stop offset="1" stop-color="#b84b35"/></linearGradient>
+ <g id="maple">
+  <path d="M0 19L-5 11 -18 13 -15 7 -27 0 -18-2 -23-12 -12-8 -9-20 -4-15 0-30 6-16 12-22 13-9 24-14 19-4 28 0 16 7 19 13 5 11Z" fill="url(#warm)" stroke="#b76d35" stroke-width=".8" stroke-linejoin="round"/>
+  <path d="M0 23V-22M0 8L-19 0M0 8L19 0M0 0L-10-12M0 0L10-13" fill="none" stroke="#99542f" stroke-opacity=".55" stroke-width="1" stroke-linecap="round"/>
+ </g>
+</defs>
+<g fill="none" stroke="#b77d45" stroke-linecap="round">
+ <path d="M169 99Q119 54 62 37T4 24" stroke-width="2.8"/>
+ <path d="M125 67Q117 37 107 23M94 47Q73 59 51 62M61 36Q47 15 35 9M141 80Q137 57 143 43" stroke-width="1.7"/>
+</g>
+<use href="#maple" transform="translate(103 18) rotate(-23) scale(.67)"/>
+<use href="#maple" transform="translate(42 9) rotate(-46) scale(.53)"/>
+<use href="#maple" transform="translate(37 65) rotate(-112) scale(.58)"/>
+<use href="#maple" transform="translate(145 37) rotate(23) scale(.55)"/>
+<path d="M73 80l3-5 3 5-3 5zM17 42l2-4 2 4-2 4z" fill="#d9a14d"/>
+</svg>
